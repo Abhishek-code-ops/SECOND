@@ -1,4 +1,4 @@
-# Solana Campus Connect — Season 2 (`SECOND`)
+# Solana Campus Connect — Season 2
 
 TypeScript workshop implementations for interacting with the **Solana Blockchain** using `@solana/web3.js`, `@solana/spl-token`, and Metaplex.
 
@@ -17,8 +17,8 @@ TypeScript workshop implementations for interacting with the **Solana Blockchain
 
 ```bash
 # 1. Clone the repository
-git clone https://github.com/Abhishek-code-ops/SECOND.git
-cd SECOND
+git clone https://github.com/Abhishek-code-ops/Solana-Campus-Connect-S2.git
+cd Solana-Campus-Connect-S2
 
 # 2. Install dependencies
 npm install
